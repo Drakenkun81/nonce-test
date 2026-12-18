@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><title>nonce test</title><body>loading<script>
+fetch('https://gemapi.bullshot.io/api/auth/nonce',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({walletAddress:'0x5C74343eaC3c563DA896eF2F85D5CcEB7194461A'})})
+.then(async r=>{document.body.innerText='NONCE '+r.status+' '+await r.text()})
+.catch(e=>{document.body.innerText='NONCE ERR '+e});
+</script></body>
